@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ناطق اسم المتصل بصوتك</string>
+    <string name="yes_in_mute">يعمل في الوضع الصامت</string>
+    <string name="sound_value">حدد مستوى الصوت : </string>
+    <string name="off">معطل</string>
+    <string name="on">يعمل</string>
+    <string name="time_to_delay">زمن التاخير :</string>
+    <string name="sound_accuracy">(دقة الصوت)</string>
+    <string name="repeat">إعادة النطق</string>
+    <string name="it_will_work_ever_the_phone_in_mute_mode">سينطق اسم المتصل ولو كان في وضع الصامت</string>
+    <string name="enter_the_delay_time_of_the_speaking_the_caller_name">أدخل زمن تأخير النطق باسم المتصل في المدى من 8 الى 15 ثانية</string>
+    <string name="submit">تأكيد</string>
+    <string name="notIfSilent">لن يعمل إذا الجهاز في وضع الصامت</string>
+    <string name="mustBe3To12">يجب أن يكون من  25 الى 10 ثانية</string>
+    <string name="repeatingDelayTime">أدخل زمن تأخير عن كل مرة يعيد فيها التكلم بصوت المتصل </string>
+    <string name="allowPermision">اضغظ لتحميل جهات الاتصال</string>
+    <string name="for_fast_settings_open_the_widget_from_widgets">للاعدادات السريعة قم بتفعيل عناصر واجهة المستخدم هذه</string>
+    <string name="press_the_record_icon_to_record_the_name_of_your_contact_by_your_voice_then_left_your_finger_to_save_the_sound">اضغط على زر الميكروفون للتسجيل وقم بتسجيل الصوت ثم اضغط مرة اخرى لحفظ الملف</string>
+    <string name="your_contacts">جهات الاتصال</string>
+    <string name="caller_speaker">ناطق اسم المتصل</string>
+    <string name="recording">جاري التسجيل…</string>
+    <string name="loading">جاري تحميل جهات الاتصال… قد يأخذ بعض الوقت للمرة الاولى فقط.</string>
+    <string name="install">تثبيت</string>
+
+    <string-array name="textAds">
+        <item>منصة اجتماعية تهتم بمشاركة تجارب الناس مع المرض</item>
+        <item>تصفح تجارب الاشخاص واضف تجربتك</item>
+        <item>قم بتحميل التطبيق الان</item>
+    </string-array>
+    <string name="ads_app_name">الحرب على المرض</string>
+    <string name="OK">موافق</string>
+    <string name="about_app">كتجربة مختلفة في مجال تطبيقات ناطق اسم المتصل: ناطق اسم المتصل بصوتك \n اختر جهة الاتصال \nسجل اسمه بصوتك الطبيعي \nاستمتع!</string>
+    <string name="version">النسخة</string>
+    <string name="developer">المطور</string>
+    <string name="studio">الاستوديو</string>
+    <string name="doroob_studio">Doroob Studio</string>
+    <string name="Disable">تعطيل</string>
+    <string name="enable">(التطبيق متوقف حالياً) تشغيل؟</string>
+    <string name="repeatEch">كرر كل: </string>
+    <string name="second"> ثوان</string>
+    <string name="settings">الاعدادات</string>
+    <string name="info">معلومات</string>
+    <string name="refresh">تحديث جهات الاتصال</string>
+    <string name="help">مساعدة</string>
+    <string name="contact_me">تواصل معنا</string>
+    <string name="first_click_on_mic_button_and_record_the_contact_name">اضغط للتسجيل ، واترك للحفظ</string>
+    <string name="second_having_finished">ثانياً: بمجرد انتهائك من التسجيل ، اضغط على الزر مرة اخرى وسيتم الحفظ تلقائياً</string>
+    <string name="press_on_play_button_to_check_your_recording">اضغط على زر التشغيل ، للاستماع الى التسجيل</string>
+    <string name="click_on_delete_button_to_delete_your_recording">اضغط على زر الحذف وسيتم حذف التسجيل مباشرة</string>
+    <string name="givePermission">اضغط لإعطاء السماحيات</string>
+    <string name="About">حول البرنامج</string>
+    <string name="batteryOptDesc">قد يعمل نظام الاندرويد على ايقاف التطبيق من العمل في الخلفية اضغط هنا لاستثناء هذا التطبيق من تحسين البطارية</string>
+    <string name="opt_out_app_from_battery_optimization">استثناء التطبيق من تحسين البطارية</string>
+    <string name="app_is_out_of_battery_optimization">التطبيق الان مستثنى من تحسين البطارية.</string>
+    <string name="outOfBatOpt">الاستثناء من تحسين البطارية</string>
+    <string name="batOptDet"><![CDATA[سنفتح لك قائمة تحسين البطارية \n حدد كل التطبيقات(All Apps) ثم اختر تطبيق (ناطق اسم المتصل بصوتك) -> قم بالغاء التفعيل الان\"]]></string>
+    <string name="search_contact_s_name_or_number">ابحث عن اسم أو رقم جهة الاتصال</string>
+    <string name="ifAppNotWorking">إذا كان التطبيق لا يعمل لديك</string>
+    <string name="p1">\"عزيزي المستخدم! أنت تستخدم Android \"</string>
+    <string name="p2">متجر Play يرفض اعطاء بعض السماحيات للتطبيق. لحل المشكلة قم بتحميل النسخة الكاملة من موقعنا الان وسيعمل التطبيق</string>
+    <string name="visiteSite">زيارة الموقع</string>
+    <string name="UpgradeNow">تحديث الان</string>
+    <string name="ignore">تجاهل</string>
+    <string name="more_info">مزيد من المعلومات</string>
+
+</resources>

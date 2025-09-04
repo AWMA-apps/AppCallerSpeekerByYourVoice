@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/colorSecondary">
+
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorPrimary"
+        app:title="@string/About"
+        app:titleTextColor="@color/white"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/version"
+        android:textSize="18sp"
+        android:textColor="#151313"
+        android:paddingEnd="16dp"
+        android:textStyle="bold"
+        android:paddingStart="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1.0 (1)"
+        android:id="@+id/tvVersion"
+        android:textColor="#2C2B2B"
+        android:textSize="14sp"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/developer"
+        android:textColor="#2B2626"
+        android:textSize="18sp"
+        android:paddingEnd="16dp"
+        android:textStyle="bold"
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mohammed S. Al-Asadie"
+        android:textSize="14sp"
+        android:textColor="#2C2B2B"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp"
+        />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/studio"
+        android:textSize="18sp"
+        android:textColor="#2B2626"
+        android:paddingTop="16dp"
+        android:paddingEnd="16dp"
+        android:textStyle="bold"
+        android:paddingStart="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/doroob_studio"
+        android:textSize="14sp"
+        android:paddingEnd="16dp"
+        android:paddingStart="16dp"
+        android:textColor="#2C2B2B"
+        android:layout_marginTop="2dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal">
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/gmail_dev"
+            android:padding="5dp"
+            android:id="@+id/ivMyGmail"/>
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/facebook_dev"
+            android:layout_marginEnd="12dp"
+            android:padding="5dp"
+            android:layout_marginStart="12dp"
+            android:id="@+id/ivMyFacebook"/>
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/whatsapp_dev"
+            android:id="@+id/ivMyWhatsapp"
+            android:padding="5dp"/>
+    </LinearLayout>
+
+</LinearLayout>

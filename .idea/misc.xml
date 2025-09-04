@@ -1,0 +1,40 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/drawable/btn.xml" value="0.138" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/drawable/cn_bc.xml" value="0.138" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/drawable/ic_mic.xml" value="0.148" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/drawable/ic_yellow_help.xml" value="0.163" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/activity_main.xml" value="0.16666666666666666" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/activity_settings.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/activity_splash.xml" value="0.22" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/ad_unified_contatc_form.xml" value="0.22" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/ad_unified_contatc_list.xml" value="0.22" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/ad_unified_contatc_no_mediaview.xml" value="0.3333333333333333" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/adplaceholder.xml" value="0.22" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/adplaceholder_full_native.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/adplaceholder_native.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/alert_about_app.xml" value="0.22" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/alert_delay_time.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/closing_ad_unified.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/item_ad_banner.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/item_contact.xml" value="0.22" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/item_contacts_list_banned_ad.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/item_settings.xml" value="0.22" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/native_ad_contacts.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/native_ad_contacts_bottom.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/native_ad_settings.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/layout/work__widget.xml" value="0.1796875" />
+        <entry key="..\:/programes/AndroidStudio/Folder/AppCallerSpeekerByYourVoice/app/src/main/res/menu/main_activity_menu.xml" value="0.1796875" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="jbr-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

@@ -1,0 +1,27 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="156dp"
+    android:layout_height="60dp"
+    android:padding="@dimen/widget_margin">
+
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:id="@+id/word_wid"
+        android:background="@drawable/on"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="7dp"
+        android:layout_marginStart="7dp" />
+
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:id="@+id/mute_wid"
+        android:background="@drawable/offmute"
+        android:layout_alignBottom="@+id/word_wid"
+        android:layout_toRightOf="@+id/word_wid"
+        android:layout_toEndOf="@+id/word_wid"
+        android:layout_marginLeft="22dp"
+        android:layout_marginStart="22dp" />
+
+
+</RelativeLayout>

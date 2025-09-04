@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "264262898190",
+    "firebase_url": "https://you-speak-44481.firebaseio.com",
+    "project_id": "you-speak-44481",
+    "storage_bucket": "you-speak-44481.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264262898190:android:8460804878c9fbaab1a25f",
+        "android_client_info": {
+          "package_name": "com.doroob.usyc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "264262898190-ec34kropvj3jrtup014ejmbto5pju0ji.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.doroob.usyc",
+            "certificate_hash": "324ea657ae7eacef60811210e4fff27589543c78"
+          }
+        },
+        {
+          "client_id": "264262898190-85lrejanc3vnevpt68eglq9j1aqfuc5p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9yYSzfIefG6suHThJbLpr3LE3jfBK0PU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "264262898190-85lrejanc3vnevpt68eglq9j1aqfuc5p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-7831733331383820~6658255397"
+    }
+  ],
+  "configuration_version": "1"
+}

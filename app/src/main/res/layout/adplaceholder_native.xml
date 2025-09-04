@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:theme="@style/AppTheme"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <FrameLayout
+        android:id="@+id/fl_adplaceholder"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Google Ad Place"
+            android:textSize="24dp"
+            android:textColor="@color/grayColor"
+            android:layout_gravity="center"
+            android:gravity="center_vertical"
+            android:minHeight="290dp"
+            android:padding="16dp"/>
+
+    </FrameLayout>
+
+</LinearLayout>
